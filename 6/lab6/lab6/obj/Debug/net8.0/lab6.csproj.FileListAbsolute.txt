@@ -1,0 +1,14 @@
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\6\lab6\lab6\bin\Debug\net8.0\lab6.exe
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\6\lab6\lab6\bin\Debug\net8.0\lab6.deps.json
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\6\lab6\lab6\bin\Debug\net8.0\lab6.runtimeconfig.json
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\6\lab6\lab6\bin\Debug\net8.0\lab6.dll
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\6\lab6\lab6\bin\Debug\net8.0\lab6.pdb
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\6\lab6\lab6\obj\Debug\net8.0\lab6.GeneratedMSBuildEditorConfig.editorconfig
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\6\lab6\lab6\obj\Debug\net8.0\lab6.AssemblyInfoInputs.cache
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\6\lab6\lab6\obj\Debug\net8.0\lab6.AssemblyInfo.cs
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\6\lab6\lab6\obj\Debug\net8.0\lab6.csproj.CoreCompileInputs.cache
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\6\lab6\lab6\obj\Debug\net8.0\lab6.dll
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\6\lab6\lab6\obj\Debug\net8.0\refint\lab6.dll
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\6\lab6\lab6\obj\Debug\net8.0\lab6.pdb
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\6\lab6\lab6\obj\Debug\net8.0\lab6.genruntimeconfig.cache
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\6\lab6\lab6\obj\Debug\net8.0\ref\lab6.dll

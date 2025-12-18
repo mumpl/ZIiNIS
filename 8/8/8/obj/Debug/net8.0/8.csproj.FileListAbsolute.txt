@@ -1,0 +1,14 @@
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\8\8\8\bin\Debug\net8.0\8.exe
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\8\8\8\bin\Debug\net8.0\8.deps.json
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\8\8\8\bin\Debug\net8.0\8.runtimeconfig.json
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\8\8\8\bin\Debug\net8.0\8.dll
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\8\8\8\bin\Debug\net8.0\8.pdb
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\8\8\8\obj\Debug\net8.0\8.GeneratedMSBuildEditorConfig.editorconfig
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\8\8\8\obj\Debug\net8.0\8.AssemblyInfoInputs.cache
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\8\8\8\obj\Debug\net8.0\8.AssemblyInfo.cs
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\8\8\8\obj\Debug\net8.0\8.csproj.CoreCompileInputs.cache
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\8\8\8\obj\Debug\net8.0\8.dll
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\8\8\8\obj\Debug\net8.0\refint\8.dll
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\8\8\8\obj\Debug\net8.0\8.pdb
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\8\8\8\obj\Debug\net8.0\8.genruntimeconfig.cache
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\8\8\8\obj\Debug\net8.0\ref\8.dll

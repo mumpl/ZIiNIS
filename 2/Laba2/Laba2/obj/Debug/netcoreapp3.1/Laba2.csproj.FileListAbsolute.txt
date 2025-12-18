@@ -1,0 +1,28 @@
+E:\3 курс\ЗИиНИС\doc\Лабы\Лаба2\Laba2\Laba2\obj\Debug\netcoreapp3.1\Laba2.csproj.AssemblyReference.cache
+E:\3 курс\ЗИиНИС\doc\Лабы\Лаба2\Laba2\Laba2\obj\Debug\netcoreapp3.1\Laba2.GeneratedMSBuildEditorConfig.editorconfig
+E:\3 курс\ЗИиНИС\doc\Лабы\Лаба2\Laba2\Laba2\obj\Debug\netcoreapp3.1\Laba2.AssemblyInfoInputs.cache
+E:\3 курс\ЗИиНИС\doc\Лабы\Лаба2\Laba2\Laba2\obj\Debug\netcoreapp3.1\Laba2.AssemblyInfo.cs
+E:\3 курс\ЗИиНИС\doc\Лабы\Лаба2\Laba2\Laba2\obj\Debug\netcoreapp3.1\Laba2.csproj.CoreCompileInputs.cache
+E:\3 курс\ЗИиНИС\doc\Лабы\Лаба2\Laba2\Laba2\bin\Debug\netcoreapp3.1\Laba2.exe
+E:\3 курс\ЗИиНИС\doc\Лабы\Лаба2\Laba2\Laba2\bin\Debug\netcoreapp3.1\Laba2.deps.json
+E:\3 курс\ЗИиНИС\doc\Лабы\Лаба2\Laba2\Laba2\bin\Debug\netcoreapp3.1\Laba2.runtimeconfig.json
+E:\3 курс\ЗИиНИС\doc\Лабы\Лаба2\Laba2\Laba2\bin\Debug\netcoreapp3.1\Laba2.runtimeconfig.dev.json
+E:\3 курс\ЗИиНИС\doc\Лабы\Лаба2\Laba2\Laba2\bin\Debug\netcoreapp3.1\Laba2.dll
+E:\3 курс\ЗИиНИС\doc\Лабы\Лаба2\Laba2\Laba2\bin\Debug\netcoreapp3.1\Laba2.pdb
+E:\3 курс\ЗИиНИС\doc\Лабы\Лаба2\Laba2\Laba2\obj\Debug\netcoreapp3.1\Laba2.dll
+E:\3 курс\ЗИиНИС\doc\Лабы\Лаба2\Laba2\Laba2\obj\Debug\netcoreapp3.1\Laba2.pdb
+E:\3 курс\ЗИиНИС\doc\Лабы\Лаба2\Laba2\Laba2\obj\Debug\netcoreapp3.1\Laba2.genruntimeconfig.cache
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\Laba2\Laba2\bin\Debug\netcoreapp3.1\Laba2.exe
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\Laba2\Laba2\bin\Debug\netcoreapp3.1\Laba2.deps.json
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\Laba2\Laba2\bin\Debug\netcoreapp3.1\Laba2.runtimeconfig.json
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\Laba2\Laba2\bin\Debug\netcoreapp3.1\Laba2.runtimeconfig.dev.json
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\Laba2\Laba2\bin\Debug\netcoreapp3.1\Laba2.dll
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\Laba2\Laba2\bin\Debug\netcoreapp3.1\Laba2.pdb
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\Laba2\Laba2\obj\Debug\netcoreapp3.1\Laba2.csproj.AssemblyReference.cache
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\Laba2\Laba2\obj\Debug\netcoreapp3.1\Laba2.GeneratedMSBuildEditorConfig.editorconfig
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\Laba2\Laba2\obj\Debug\netcoreapp3.1\Laba2.AssemblyInfoInputs.cache
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\Laba2\Laba2\obj\Debug\netcoreapp3.1\Laba2.AssemblyInfo.cs
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\Laba2\Laba2\obj\Debug\netcoreapp3.1\Laba2.csproj.CoreCompileInputs.cache
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\Laba2\Laba2\obj\Debug\netcoreapp3.1\Laba2.dll
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\Laba2\Laba2\obj\Debug\netcoreapp3.1\Laba2.pdb
+D:\УЧЁБА\3 курс\ЗИиНИС Урбанович\Laba2\Laba2\obj\Debug\netcoreapp3.1\Laba2.genruntimeconfig.cache
